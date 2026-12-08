@@ -1,0 +1,6 @@
+# CSDL và file upload sinh ra khi chạy (không đưa lên Git)
+data/*.sqlite
+uploads/*
+!uploads/.htaccess
+.DS_Store
+Thumbs.db
